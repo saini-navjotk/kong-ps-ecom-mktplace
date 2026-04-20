@@ -2,29 +2,28 @@
 
 ## 1. Problem Statement
 
-A **regional e‑commerce marketplace in India** runs frequent **flash sales** that cause:
-- Sudden traffic spikes
-- High read/write pressure on APIs
-- Need for personalized user experience at scale
-
-The platform already exposes APIs for:
-- Product catalog
-- Inventory
-- Checkout
-- Order tracking
-
-The business now wants to **add AI‑powered product recommendations and search summaries** without rewriting existing services.
+A **regional e-commerce marketplace** runs flash sales across India.
+APIs support:
+● Product catalog
+● Inventory
+● Checkout
+● Order tracking
+They want to add **AI-powered product recommendations** and search summaries.
 
 ---
 
 ## 2. MVP Objectives
 
 This MVP demonstrates how **Kong Konnect** can:
+- Setup Platform for the MVP - PlatformOps
 - Manage and secure high‑traffic APIs during flash sales
+- Integrate with IdP
 - Act as a centralized API control plane
 - Enable AI capabilities as plug‑in services
 - Provide observability and traffic governance
-- Support future scale‑out to production
+- Scalability
+- Integration with Third Party Observability solution - Prometheus/ Grafana
+- Create Service Catalogue integrated with Github and Dev Portal
 
 ---
 
