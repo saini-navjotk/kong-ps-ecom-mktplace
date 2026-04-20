@@ -3,11 +3,13 @@
 ## 1. Problem Statement
 
 A **regional e-commerce marketplace** runs flash sales across India.
+
 APIs support:
-● Product catalog
-● Inventory
-● Checkout
-● Order tracking
+- Product catalog
+- Inventory
+- Checkout
+- Order tracking
+- 
 They want to add **AI-powered product recommendations** and search summaries.
 
 ---
