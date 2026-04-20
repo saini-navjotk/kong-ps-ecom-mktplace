@@ -9,7 +9,7 @@ APIs support:
 - Inventory
 - Checkout
 - Order tracking
-- 
+  
 They want to add **AI-powered product recommendations** and search summaries.
 
 ---
